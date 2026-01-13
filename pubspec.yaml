@@ -1,0 +1,99 @@
+name: TanthaCinema
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 2.1.8+26
+
+environment:
+  sdk: '>=3.4.1 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & State
+  cupertino_icons: ^1.0.6
+  flutter_riverpod: ^2.5.1
+  get_it: ^7.7.0
+
+  # Storage & Networking
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.2.3
+  localstorage: ^4.0.0+1
+  http: ^1.2.1
+  dio: ^5.5.0+1
+
+  # Utilities
+  email_validator: ^3.0.0
+  fluttertoast: ^8.2.6
+  animated_text_kit: ^4.2.2
+  url_launcher: ^6.3.0
+  carousel_slider: ^5.0.0
+  persistent_bottom_nav_bar: ^6.2.1
+  upgrader: ^10.3.0
+  wakelock_plus: ^1.2.5
+  screen_protector: ^1.4.2+1
+
+  # Media (16 KB SAFE)
+  video_player: ^2.10.1
+  chewie: ^1.8.0
+
+  # Image & Email
+  image_picker: ^1.1.2
+  flutter_email_sender: ^6.0.3
+
+  # Monetization (Google SDK – safe)
+  google_mobile_ads: ^5.1.0
+  in_app_purchase: ^3.2.3
+
+  # Payments (Native SDK – depends on NDK pinning)
+  flutter_cashfree_pg_sdk: ^2.1.1+31
+  flutter_dotenv: ^6.0.0
+  # paytm_allinonesdk: ^1.2.8   # keep disabled for now
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  hive_generator:
+  build_runner:
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - images/
+    - images/films/
+    - images/logo/
+    - images/team/
+    - assets/
+    - assets/config/
+    - assets/example_subtitles.srt
+    - .env
+
+  fonts:
+    - family: GothamThin
+      fonts:
+        - asset: fonts/Gotham-Thin.otf
+          weight: 500
+    - family: Pacifico
+      fonts:
+        - asset: fonts/Pacifico-Regular.ttf
+          weight: 500
+    - family: GothamBold
+      fonts:
+        - asset: fonts/GothamBold.ttf
+          weight: 500
+    - family: GothamBook
+      fonts:
+        - asset: fonts/GothamBook.ttf
+          weight: 500
+    - family: GothamLight
+      fonts:
+        - asset: fonts/GothamLight.ttf
+          weight: 500
+    - family: GothamMedium
+      fonts:
+        - asset: fonts/GothamMedium.ttf
+          weight: 500

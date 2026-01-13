@@ -1,0 +1,85 @@
+Introduction
+Thanks for choosing Tantha!
+
+At Tantha, we want to give you the best possible experience to ensure that you enjoy our service. To do this we need to understand your streaming habits so we can deliver an exceptional and personalized service specifically for you. Your privacy and the security of your personal data is, and will always be, enormously important to us. So, we want to transparently explain how and why we gather, store, share and use your personal data - as well as outline the controls and choices you have around when and how you choose to share your personal data.
+That is our objective, and this Privacy Policy ("Policy") will explain exactly what we mean in further detail below.
+About this Policy
+The aim of this Policy is to:
+
+	1	Ensure that you understand what personal data we collect about you, the reasons why we collect and use it, and who we share it with;
+	2	Explain the way we use the personal data that you share with us in order to give you a great experience when you are using the Tantha Service; and
+	3	Explain your rights and choices in relation to the personal data we collect and process about you and how we will protect your privacy.
+ 
+From time to time, we may develop new or offer additional services. If the introduction of these new or additional services results in any material change to the way we collect or process your personal data we will provide you with more information or additional terms or policies. Unless stated otherwise when we introduce these new or additional services, they will be subject to this Policy.
+
+Sign up, Login and Authentication
+In order to verify user whether they are fake or not, we used OTP(one time password) for mobile number authentication as for email authentication we used an email with code send to the particular user email. This process is done in order to give a nice and friendly environment to the user.  By Signing up on the app he/she is agreeing to receive text message from the platform as well as an email in case of email sign up.
+Information We Collect
+Information You Give Us
+
+When you use the Platform, for example to register to create an account, update your information, sign up for a subscription, use certain features, access or download content, purchase items or enter into promotions, refer others to the Platform, interact with us via third party application or social media sites, request customer support or otherwise communicate with us, we or our service providers or business partners may collect information that relates to you, including personal information, such as your name, e-mail address, telephone number, mobile phone number, credit card or debit card details, geographic location, mailing address, date of birth, gender, demographic information, photos, videos, and social media account details.
+
+Information Collected Automatically
+
+Whenever you visit or interact with the Platform, Tantha, as well as any third-party advertisers and/or service providers, may use a variety of technologies that automatically or passively collect information about how the Platform is accessed and used ("Usage Information"). Usage Information may include information collected in the following ways:
+	•	Log Files: Information is logged about your use of the Platforms, including your browser type, operating system, activations, content you purchase, access, download or burn, access and listening times, the page served and the preceding page views. This statistical usage data provides us with information about the use of the Platform, such as how many visitors visit a specific page on the Platform, how long they stay on that page, and which hyperlinks, if any, they "click" on. It also provides us with information about your interactions with songs, playlists, audiovisual content and other Tantha users, as well as advertising and products or services offered through or linked from the Platform. This information helps us keep our Platform fresh and interesting to our visitors and tailor content to a visitor’s interests. 
+	•	Location Information: We may collect information about the location of your device when you access or use the Platform; or if you choose to turn on your Bluetooth, Wi-Fi or other geolocation functionality when you use the App, subject to your consent, the App may collect and use your geolocation information.
+	•	We may share your location with certain third-parties for analytics and advertising purposes.
+	•	If you initially consent to our collection of location information, you can subsequently stop the collection of this information at any time by going to the setting feature on your Device and changing your preferences. If you do so, certain features of our App may no longer function. You also may stop our collection of location information by following the standard uninstall process to remove our App from your device.
+	•	Device Identifiers: Tantha may automatically collect your IP address or other unique identifier ("Device Identifier") for the computer, mobile device, tablet or other device (collectively, "Device") you use to access the Platform, including the hardware model and mobile network information. A Device Identifier is a number that is automatically assigned to your Device when you access a web site or its servers, and includes AD-IDs or IDFAs, and our computers identify your Device by its Device Identifier.
+
+Information Received from Other Sources
+
+We also may obtain information from other sources and combine that with information we collect through the Platform. This includes:
+	•	Social media and interactive services you may choose to connect with
+	•	Third party applications and sites you may choose to integrate
+	•	Tantha's partners and service providers
+	•	Social Media and Interactive Services: If you create an account using your credentials from a third-party social media site, we will have access to certain information from that site, such as your name, profile and account information, such as lists of your friends, "likes", comments you have shared, groups and location, in accordance with the authorization procedures determined by such third-party social media site. Services like Facebook Connect give you the option to post information about your activities on our Platform to your profile page to share with others within your network.
+	•	In addition, we may receive information about you if other users of a third party application or website give us access to their profiles and you are one of their "connections" or information about you is otherwise accessible through your "connections'" web page, profile page, or similar page on a social networking or other third party website or interactive service.
+	•	Information We Receive from You and/or Your Telecom Provider: If you choose to create and/or log in to a Tantha account using your SIM credentials through a single-sign-on mechanism, you acknowledge and agree that we will have access to the following information that you may provide and/or hereby consent to be collected from your telecom service provider: mobile number, age range, gender, and unique Tantha subscriber ID.
+	•	Integrating Third Party Applications and Sites: You may integrate your Tantha account with third party applications and sites. If you do, we may receive similar information related to your interactions with the Tantha service on third party application(s) you have chosen to integrate with Tantha, as well as information about your publicly available activity on the third party application or site.
+	•	Tantha's Partners and Service Providers: We may also receive information about you from our partners and service providers, (including, for example, business partners, analytics vendors, advertising networks and search information providers) which we use to personalize your Tantha experience, to measure ad quality and responses, and to display ads that are more likely to be relevant to you.
+	•	Information We Receive from the Predecessor Application: We may also receive/migrate certain information about you from a previous version or predecessor application that you may migrate and/or upgrade from, to help personalize your Tantha experience.
+
+How We Use the Information Collected
+
+We use the information about you to operate and maintain our Platform, and provide you with access to the Platform, including providing customer and technical support, processing payments and transactions, and tailoring content and advertising. Tantha will use your information to:
+	•	respond to your questions and requests and provide customer service;
+	•	provide you with access to certain features of the Platform;
+	•	deliver the services you request, process transactions and send you related information;
+	•	verify your identity; communicate with you about your activities on the Platform;
+	•	tailor content, advertisements, offers and promotions offered by Tantha and others, and provide news and other information we think will be of interest to you;
+	•	perform market research, Platform analytics and operations;
+	•	personalize and improve the Platform and products, services and advertising (including for third party products and services) made available on or outside the Platform (including on other sites/ apps that you visit), for example by providing personalized or localized content, recommendations, features, and provide advertisements, content or features that match your interests and preferences;
+	•	link or combine with information we receive from others to help understand your needs and to provide you with better service;
+	•	contact you with regard to your use of the Platform and interest in certain products and services, and, in our discretion, changes to any Tantha policy;
+	•	communicate with you, either directly or through one of our partners, for marketing and promotional purposes via emails, notifications, or other messages, consistent with any permissions you may have communicated to us; and
+	•	for purposes disclosed at the time you provide your personal information (relevant to those purposes) or otherwise with your consent.
+We may also use Device Identifiers to administer the Platform, help diagnose problems with our servers, analyze trends, track users’ web page movements, help identify, and gather broad demographic information for aggregate use.
+
+Keeping your Personal Data Safe
+
+We are committed to protecting our users' personal data. We implement appropriate technical and organizational measures to help protect the security of your personal data; however, please note that no system is ever completely secure. We have implemented various policies including pseudonymisation, encryption, access, and retention policies to guard against unauthorized access and unnecessary retention of personal data in our systems.
+Your password protects your user account, so we encourage you to use a strong password that is unique to your Tantha account, never share your password with anyone, limit access to your computer and browser, and log out after having used the Tantha Service.
+
+Advertising Services
+
+We may allow third parties to serve you ads across the Internet and use third party ad networks providers to help present ads on the Platform using Cookies and similar technologies/. These third parties may collect or have access to your Usage Information. In order to personalize these ads or content, we or a data partner may connect and/or share de-identified demographic or other data about you (received from third parties) either to data you provided to us or to Usage Information collected from you. The use of cookies, pixel tags, or similar technologies by these third parties is subject to their own privacy policies.
+If you do not want to receive the benefits of targeted advertising, go the section below on Your Choice for more information on how to opt-out of these tracking and advertising services.
+Please note that even after opting out of targeted advertising, you will still see advertisements while you’re browsing online, however they will not be targeted and may be less relevant to you and your interests, and we may still track your visits to the Platform for our own analytics, operations and security purposes.
+
+More Information
+
+Many network advertising programs allow you to view and manage the interest categories they have compiled from your online browsing activities. These interest categories help determine the types of targeted advertisements you may receive.
+Please note that if a third party content provider asks us to show content to users with certain characteristics (for example, women ages 18-24) or a segment of that group (for example, women ages 18-24 who are located in a particular locality) and you respond to that content or click on links embedded in that content, the third-party content provider may conclude that you have the characteristics of the audience that they are trying to reach.
+Tantha does not have access to or control over cookies, web beacons, or other technologies that third parties who have asked us to show you content may use, and the privacy practices of these third parties are not covered by this privacy policy. Please contact these companies directly for information on their data collection and privacy practices.
+
+How to Contact Us
+
+If you have any questions or concerns regarding this Privacy Policy, please contact us at:
+
+Director - Tantha Entertainment Pvt. Ltd.
+Address: Uripok Haorongbam Leikai, RIMS Road, UPAL Leirak
+Landmark: Opposite MM Gas Booking Service.
+
+Email: support@tanthaentertainment.com/ admin@tanthaentertainment.com  
