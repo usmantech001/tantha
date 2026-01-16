@@ -2,6 +2,7 @@
 
 import 'dart:async';
 import 'dart:io';
+import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -64,17 +65,45 @@ class _MainPlayerState extends State<MainPlayer> {
     const Duration(minutes: 1),
   ];
 
-  /* -------------------- INIT -------------------- */
+  // WATERMARK
+  Timer? _watermarkTimer;
+  Alignment _watermarkAlignment = Alignment.topLeft;
+
+  String? get watermarkText {
+    String? phone = sharedPreferences?.getString('username');
+   if(phone!=null){
+    phone = '${phone!.substring(0,4)} ******* ${phone!.substring(phone.length-3,phone.length)}';
+   }
+    //final deviceId = sharedPreferences?.getString('deviceId') ?? 'A1B2C3D4';
+    return phone;
+  }
 
   @override
   void initState() {
     super.initState();
+    // SystemChrome.setPreferredOrientations([
+    //   DeviceOrientation.landscapeLeft,
+    //   DeviceOrientation.landscapeRight,
+    // ]);
+
     _checkMovieAccess();
     _createInterstitialAd();
     _initVideo();
+    _startWatermarkMovement();
   }
 
-  /* -------------------- VIDEO -------------------- */
+  void _startWatermarkMovement() {
+    final random = Random();
+    _watermarkTimer = Timer.periodic(const Duration(seconds: 6), (_) {
+      if (!mounted) return;
+      setState(() {
+        _watermarkAlignment = Alignment(
+          random.nextDouble() * 2 - 1,
+          random.nextDouble() * 2 - 1,
+        );
+      });
+    });
+  }
 
   Future<void> _initVideo() async {
     final source = widget.isMovieDownloaded
@@ -104,8 +133,6 @@ class _MainPlayerState extends State<MainPlayer> {
     setState(() {});
   }
 
-  /* -------------------- PROGRESS -------------------- */
-
   void _startProgressWatcher() {
     progressTimer = Timer.periodic(const Duration(seconds: 1), (timer) async {
       if (!_videoController.value.isInitialized) return;
@@ -118,7 +145,6 @@ class _MainPlayerState extends State<MainPlayer> {
         return;
       }
 
-      // Ads logic (free users)
       if (isFreeAccount &&
           moviePurchased &&
           adsForFree.isNotEmpty &&
@@ -131,7 +157,6 @@ class _MainPlayerState extends State<MainPlayer> {
         adsForFree.removeLast();
       }
 
-      // Stream count
       if (!counted &&
           currentProgress.inMinutes >
               (0.75 * totalDuration.inMinutes)) {
@@ -149,8 +174,6 @@ class _MainPlayerState extends State<MainPlayer> {
       }
     });
   }
-
-  /* -------------------- ADS -------------------- */
 
   void _createInterstitialAd() {
     InterstitialAd.load(
@@ -190,8 +213,6 @@ class _MainPlayerState extends State<MainPlayer> {
     _interstitialAd = null;
   }
 
-  /* -------------------- ACCESS -------------------- */
-
   void _checkMovieAccess() {
     for (final m in userBuyMovies ?? []) {
       if (m.id == widget.movie?.id) moviePurchased = true;
@@ -206,22 +227,10 @@ class _MainPlayerState extends State<MainPlayer> {
     }
   }
 
-  /* -------------------- DISPOSE -------------------- */
-
   @override
   void dispose() {
     progressTimer?.cancel();
-
-    if (currentProgress >= totalDuration) {
-      Hive.box('movie last seen')
-          .put(widget.movie?.id, Duration.zero);
-      Hive.box('continue watching').delete(widget.movie?.id);
-    } else {
-      Hive.box('movie last seen')
-          .put(widget.movie?.id, currentProgress);
-      Hive.box('continue watching')
-          .put(widget.movie?.id, widget.movie);
-    }
+    _watermarkTimer?.cancel();
 
     _videoController.dispose();
     _chewieController?.dispose();
@@ -233,49 +242,96 @@ class _MainPlayerState extends State<MainPlayer> {
     super.dispose();
   }
 
-  /* -------------------- UI -------------------- */
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.black,
-      appBar: AppBar(),
+     // appBar: AppBar(),
       body: _chewieController == null
-          ? const Center(child: CircularProgressIndicator())
-          : Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                AspectRatio(
-                  aspectRatio:
-                      _videoController.value.aspectRatio,
-                  child: Chewie(controller: _chewieController!),
-                ),
-                const SizedBox(height: 10),
-                Row(
+          ? const Center(
+              child: CircularProgressIndicator(color: Colors.red),
+            )
+          : Stack(
+            children: [
+              Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    const Text(
-                      "Now Playing",
-                      style: TextStyle(
-                          color: Colors.white,
-                          fontFamily: "GothamBold"),
+                    Column(
+                      children: [
+                        AspectRatio(
+                          aspectRatio:
+                              _videoController.value.aspectRatio,
+                          child: Stack(
+                            fit: StackFit.expand,
+                            children: [
+                              Chewie(controller: _chewieController!),
+                        
+                             if(watermarkText!=null) IgnorePointer(
+                                child: AnimatedAlign(
+                                  alignment: _watermarkAlignment,
+                                  duration: const Duration(milliseconds: 800),
+                                  child: Opacity(
+                                    opacity: 0.28,
+                                    child: Padding(
+                                      padding: const EdgeInsets.all(12),
+                                      child: Text(
+                                        watermarkText!,
+                                        style: const TextStyle(
+                                          color: Colors.white,
+                                          fontSize: 13,
+                                          fontWeight: FontWeight.bold,
+                                          shadows: [
+                                            Shadow(
+                                              blurRadius: 2,
+                                              color: Colors.black,
+                                              offset: Offset(1, 1),
+                                            ),
+                                          ],
+                                        ),
+                                      ),
+                                    ),
+                                  ),
+                                ),
+                              ),
+                            
+                            ],
+                          ),
+                        ),
+                      ],
                     ),
-                    const SizedBox(width: 6),
-                    Text(
-                      widget.movie?.movieTitle ?? "",
-                      style: const TextStyle(
-                          color: Colors.white70,
-                          fontFamily: "GothamBold"),
-                    ),
+                    const SizedBox(height: 10),
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        const Text(
+                          "Now Playing",
+                          style: TextStyle(
+                              color: Colors.white,
+                              fontFamily: "GothamBold"),
+                        ),
+                        const SizedBox(width: 6),
+                        Text(
+                          widget.movie?.movieTitle ?? "",
+                          style: const TextStyle(
+                              color: Colors.white70,
+                              fontFamily: "GothamBold"),
+                        ),
+                      ],
+                    )
                   ],
-                )
-              ],
-            ),
+                ),
+                  Positioned(
+                        top: 70,
+                        child: 
+                       InkWell(
+                        onTap: () => Navigator.pop(context),
+                        child: Icon(Icons.navigate_before, color: Colors.white, size: 40,))
+                      )
+            ],
+          ),
     );
   }
 }
-
-/* -------------------- UTILS -------------------- */
 
 class Utils {
   static Future<String> getFileUrl(String fileName) async {

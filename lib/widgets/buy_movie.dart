@@ -69,17 +69,20 @@ class _BuyMovieState extends State<BuyMovie> {
           'x-client-secret':PRODUCTION_PAYMENT_CLIENT_SECRET,
           'x-api-version': '2023-08-01',
       };
+      final orderID = "MOVIE_${DateTime.now().millisecondsSinceEpoch}";
+      print('..the header is $headers');
       final res = await http.post(
         Uri.parse(api),
         headers: headers,
         body: jsonEncode({
+          "order_id" : orderID,
           "order_amount": widget.movie?.sell_price ?? 0,
           "order_currency": "INR",
           "customer_details": {
             "customer_id": userId,
             "customer_name": phone,
             "customer_email": "$phone@gmail.com",
-            "customer_phone": "+91$phone",
+            "customer_phone": phone,
           }
         }),
       );

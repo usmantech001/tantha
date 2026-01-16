@@ -218,7 +218,16 @@ class _MainPlayerState extends State<MainPlayer> {
       backgroundColor: Colors.black,
       body: _chewieController == null
           ? const Center(child: CircularProgressIndicator())
-          : Chewie(controller: _chewieController!),
+          : Column(
+            children: [
+              Chewie(controller: _chewieController!),
+              Container(
+                height: 100,
+                width: 400,
+                color: Colors.amberAccent,
+              )
+            ],
+          ),
     );
   }
 }
@@ -231,3 +240,4 @@ class Utils {
     return "${directory.path}/$fileName";
   }
 }
+
